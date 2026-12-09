@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorteo de nombres y equipos</title>
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1><img src="icons/icon-48.png" alt="">Sorteo de nombres y equipos</h1>
+  <button id="pantalla" title="Pantalla completa (tecla F)">⛶ Pantalla completa</button>
+</header>
+<main class="grilla">
+  <section class="lista controles" aria-labelledby="t-lista">
+    <h2 id="t-lista">Lista</h2>
+    <div class="fila">
+      <select id="listas" aria-label="Listas guardadas"></select>
+      <button id="nueva" title="Crear una lista nueva">+ Nueva</button>
+      <button id="borrar" title="Borrar la lista elegida">🗑</button>
+    </div>
+    <input id="nombreLista" aria-label="Nombre de la lista" maxlength="40">
+    <textarea id="nombres" rows="12" spellcheck="false" aria-label="Nombres, uno por línea" placeholder="Un nombre por línea&#10;Ana&#10;Bruno&#10;Camila"></textarea>
+    <p class="cuenta" id="cuenta">0 nombres</p>
+  </section>
+  <section class="escena" aria-labelledby="t-escena">
+    <h2 id="t-escena" class="sr">Resultado</h2>
+    <div class="modos controles" role="tablist" aria-label="Qué hacer">
+      <button role="tab" data-modo="uno" aria-selected="true">🎯 Elegir uno</button>
+      <button role="tab" data-modo="sin" aria-selected="false">🎟 Sacar sin repetir</button>
+      <button role="tab" data-modo="equipos" aria-selected="false">👥 Armar equipos</button>
+    </div>
+    <div id="opEquipos" class="fila controles oculto">
+      <label>Cantidad <input id="cantidad" type="number" min="2" max="50" value="2"></label>
+      <select id="tipo" aria-label="Cómo armar">
+        <option value="equipos">equipos</option>
+        <option value="por">integrantes por equipo</option>
+      </select>
+    </div>
+    <div id="pantallaRes" class="resultado" aria-live="polite">Tocá «Sortear»</div>
+    <div id="equipos" class="equipos oculto"></div>
+    <div class="fila controles">
+      <button class="prim grande" id="sortear">🎲 Sortear</button>
+      <button id="reponer" class="oculto">↺ Volver a poner todos</button>
+    </div>
+    <p class="salieron oculto" id="salieron"></p>
+  </section>
+</main>
+<footer class="pie">Más sorteos y herramientas gratis para el aula en <a href="https://acertazo.com/sorteos/sorteo-de-nombres/?utm_source=extension&amp;utm_campaign=sorteo" target="_blank" rel="noopener">acertazo.com</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+main.grilla{display:grid;grid-template-columns:minmax(240px,320px) 1fr;align-items:stretch;justify-content:stretch;gap:24px;max-width:1300px;margin:0 auto}
+h2{margin:0 0 4px;font-size:18px;color:var(--suave)}
+.lista{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--borde);border-radius:18px;padding:16px}
+.lista .fila{justify-content:flex-start;flex-wrap:nowrap}
+.lista select{flex:1;min-width:0}
+.lista input,.lista textarea{width:100%;background:var(--fondo)}
+.lista textarea{flex:1;min-height:240px;resize:vertical;line-height:1.5}
+.cuenta{margin:0;color:var(--suave);font-size:14px}
+.escena{display:flex;flex-direction:column;align-items:center;gap:18px;min-width:0}
+.modos{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.modos button[aria-selected="true"]{border-color:var(--verde);color:var(--verde)}
+.resultado{min-height:42vh;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(40px,9vw,120px);font-weight:900;line-height:1.05;word-break:break-word;padding:10px;border-radius:24px;background:radial-gradient(circle at 50% 40%,#2a2160,transparent 70%)}
+.resultado.girando{color:var(--suave)}
+.resultado.listo{color:var(--verde);animation:salto .35s ease-out}
+@keyframes salto{from{transform:scale(.85)}to{transform:scale(1)}}
+.grande{font-size:22px;padding:14px 34px}
+.salieron{margin:0;color:var(--suave);text-align:center;max-width:800px}
+.equipos{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;width:100%}
+.equipo{background:var(--panel);border:2px solid var(--borde);border-radius:16px;padding:12px 16px}
+.equipo h3{margin:0 0 8px;color:var(--amarillo)}
+.equipo ol{margin:0;padding-left:22px;font-size:18px;line-height:1.5}
+@media (max-width:760px){main.grilla{grid-template-columns:1fr}}
+:fullscreen main.grilla{grid-template-columns:1fr}
+:fullscreen .lista{display:none}
+@media (prefers-reduced-motion:reduce){.resultado.listo{animation:none}}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medidor de ruido para el aula</title>
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1><img src="icons/icon-48.png" alt="">Medidor de ruido para el aula</h1>
+  <button id="pantalla" title="Pantalla completa (tecla F)">⛶ Pantalla completa</button>
+</header>
+<main>
+  <div id="inicio" class="inicio">
+    <p>El medidor usa el micrófono de esta computadora para ver cuánto ruido hay. <strong>No graba ni envía nada</strong>: el sonido se analiza en el momento y se descarta.</p>
+    <button class="prim grande" id="empezar">🎤 Empezar a medir</button>
+    <p class="error oculto" id="error" role="alert"></p>
+  </div>
+  <div id="medidor" class="medidor oculto">
+    <div class="cara" id="cara" aria-hidden="true">😊</div>
+    <div class="mensaje" id="mensaje" aria-live="polite">¡Muy bien!</div>
+    <div class="barra" role="meter" aria-label="Nivel de ruido" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barraMeter">
+      <div class="relleno" id="relleno"></div>
+      <div class="limite" id="marcaLimite" title="Límite"></div>
+    </div>
+    <div class="contador" id="contador">Veces que se pasó del límite: 0</div>
+    <div class="controles fila ajustes">
+      <label>Sensibilidad <input type="range" id="sens" min="1" max="10" value="5"></label>
+      <label>Límite <input type="range" id="limite" min="20" max="95" value="70"></label>
+      <button id="alarma" aria-pressed="false">🔕 Alarma</button>
+      <button id="cero">↺ Contador a cero</button>
+      <button id="pausa">⏸ Pausar</button>
+    </div>
+  </div>
+</main>
+<footer class="pie">Más versiones del medidor (capibara, gato, semáforo) y herramientas para el aula en <a href="https://acertazo.com/herramientas/medidor-de-ruido/?utm_source=extension&amp;utm_campaign=ruido" target="_blank" rel="noopener">acertazo.com</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

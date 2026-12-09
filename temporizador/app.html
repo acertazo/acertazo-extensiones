@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temporizador para el aula</title>
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1><img src="icons/icon-48.png" alt="">Temporizador para el aula</h1>
+  <div class="fila">
+    <button id="sonido" aria-pressed="true" title="Activar o desactivar el sonido">🔔 Sonido</button>
+    <button id="pantalla" title="Pantalla completa (tecla F)">⛶ Pantalla completa</button>
+  </div>
+</header>
+<main>
+  <div class="reloj" id="reloj">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="pista" cx="100" cy="100" r="88"></circle>
+      <circle class="arco" id="arco" cx="100" cy="100" r="88"></circle>
+    </svg>
+    <div class="tiempo" id="tiempo" role="timer" aria-live="off">05:00</div>
+    <div class="estado" id="estado" aria-live="polite">Listo</div>
+  </div>
+  <div class="controles">
+    <div class="fila" id="atajos" aria-label="Tiempos rápidos"></div>
+    <div class="fila">
+      <label>Minutos <input id="min" type="number" min="0" max="180" value="5" inputmode="numeric"></label>
+      <label>Segundos <input id="seg" type="number" min="0" max="59" value="0" inputmode="numeric"></label>
+      <button id="fijar">Poner</button>
+    </div>
+    <div class="fila grandes">
+      <button class="prim" id="iniciar">▶ Empezar</button>
+      <button id="reiniciar">↺ Reiniciar</button>
+      <button id="mas">+1 min</button>
+    </div>
+    <p class="ayuda">Espacio: empezar o pausar · R: reiniciar · F: pantalla completa</p>
+  </div>
+</main>
+<footer class="pie">Más herramientas gratis para el aula en <a href="https://acertazo.com/herramientas/temporizador-para-el-aula/?utm_source=extension&amp;utm_campaign=temporizador" target="_blank" rel="noopener">acertazo.com</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
