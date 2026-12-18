@@ -1,5 +1,7 @@
 # Extensiones de Acertazo para el aula
 
+<a href="https://opensourcealternatives.to/" target="_blank" rel="noopener"><img src="https://opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
+
 Tres extensiones gratuitas para Chrome, Edge y Firefox, pensadas para docentes. Funcionan sin conexión, no piden permisos y no recopilan datos.
 
 Son versiones para el navegador de herramientas de [acertazo.com](https://acertazo.com/juegos-educativos/), un sitio de juegos educativos y herramientas para el aula, gratis y sin registro.
